@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom & Brew | Coffee & Flowers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Bloom & Brew 🌷</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#flowers">Flowers</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="cart-btn" class="cart-btn">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">A little coffee, a lot of love</p>
+
+            <h1>Where coffee meets flowers</h1>
+
+            <p>
+                A cozy place to enjoy delicious coffee,
+                sweet treats and beautiful flowers.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">Explore our menu</a>
+                <a href="#flowers" class="btn btn-outline">Discover flowers</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-header">
+            <p class="subtitle">Made with love</p>
+            <h2>Our Coffee & Treats</h2>
+            <p>Little moments deserve delicious flavors.</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="coffee">Coffee</button>
+            <button class="filter-btn" data-category="dessert">Desserts</button>
+        </div>
+
+        <div class="products">
+
+            <article class="product-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80"
+                     alt="Latte coffee">
+
+                <div class="product-info">
+                    <h3>Vanilla Latte</h3>
+                    <p>A smooth latte with a touch of vanilla.</p>
+                    <span class="price">8 DT</span>
+                    <button class="add-btn" data-name="Vanilla Latte" data-price="8">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80"
+                     alt="Cappuccino">
+
+                <div class="product-info">
+                    <h3>Cappuccino</h3>
+                    <p>Espresso topped with creamy milk foam.</p>
+                    <span class="price">7 DT</span>
+                    <button class="add-btn" data-name="Cappuccino" data-price="7">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+                     alt="Chocolate cake">
+
+                <div class="product-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>A soft and rich chocolate cake.</p>
+                    <span class="price">9 DT</span>
+                    <button class="add-btn" data-name="Chocolate Cake" data-price="9">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
+                     alt="Strawberry dessert">
+
+                <div class="product-info">
+                    <h3>Strawberry Cheesecake</h3>
+                    <p>Cheesecake with a sweet strawberry topping.</p>
+                    <span class="price">10 DT</span>
+                    <button class="add-btn" data-name="Strawberry Cheesecake" data-price="10">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- FLOWERS SECTION -->
+    <section class="flowers-section" id="flowers">
+
+        <div class="section-header">
+            <p class="subtitle">Flowers for every moment</p>
+            <h2>Our Floral Collection</h2>
+            <p>Bring a little beauty into your day.</p>
+        </div>
+
+        <div class="products">
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80"
+                     alt="Pink flowers">
+
+                <div class="product-info">
+                    <h3>Pink Bouquet</h3>
+                    <p>A delicate bouquet of pink flowers.</p>
+                    <span class="price">35 DT</span>
+                    <button class="add-btn" data-name="Pink Bouquet" data-price="35">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=800&q=80"
+                     alt="Flower bouquet">
+
+                <div class="product-info">
+                    <h3>Spring Bouquet</h3>
+                    <p>A colorful bouquet inspired by spring.</p>
+                    <span class="price">40 DT</span>
+                    <button class="add-btn" data-name="Spring Bouquet" data-price="40">
+                        Add to cart
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=80"
+                     alt="Cozy coffee shop">
+            </div>
+
+            <div class="about-text">
+                <p class="subtitle">Our story</p>
+                <h2>A place to slow down</h2>
+
+                <p>
+                    Bloom & Brew is more than a coffee shop.
+                    It's a cozy space where coffee, desserts
+                    and flowers come together.
+                </p>
+
+                <p>
+                    Whether you're reading a book, meeting a friend
+                    or choosing a bouquet, we want every moment
+                    to feel special.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+
+        <div class="section-header">
+            <p class="subtitle">We would love to hear from you</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <form id="contact-form">
+
+            <input type="text" id="name" placeholder="Your name" required>
+
+            <input type="email" id="email" placeholder="Your email" required>
+
+            <textarea id="message" placeholder="Your message..." required></textarea>
+
+            <button type="submit" class="btn">Send message</button>
+
+        </form>
+
+        <p id="form-message"></p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Bloom & Brew 🌷</h3>
+        <p>Coffee, flowers & little moments.</p>
+        <p>© 2026 Bloom & Brew. Created as a student project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
